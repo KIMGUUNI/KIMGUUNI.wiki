@@ -1,4 +1,6 @@
-# LeapMotion 센서를 이용한 유아용 교육 로봇
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=🖐LeapMotion%20센서를%20이용한%20유아용%20교육%20로봇&fontSize=40" /></p>
+
+# 
 > LeapMotion 센서로 손가락 개수를 인식하고 그 값에 따라 이동하는 로봇
 
 <p align="center"><img src ="https://github.com/KIMGUUNI/KIMGUUNI/assets/142488092/c81e53c1-2211-4882-9078-29ea1c0d51de" ></p>

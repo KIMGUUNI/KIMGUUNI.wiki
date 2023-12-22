@@ -1,4 +1,4 @@
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=🖐LeapMotion%20센서를%20이용한%20유아용%20교육%20로봇&fontSize=40" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=auto&height=150&section=header&text=🖐LeapMotion%20센서를%20이용한%20유아용%20교육%20로봇&fontSize=40" /></p>
 
 <p align="center"><img src ="https://github.com/KIMGUUNI/KIMGUUNI/assets/142488092/c81e53c1-2211-4882-9078-29ea1c0d51de" ></p>
 

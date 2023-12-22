@@ -2,6 +2,8 @@
 
 > LeapMotion 센서로 손가락 개수를 인식하고 그 값에 따라 이동하는 로봇
 
+<br>
+
 <p align="center"><img src ="https://github.com/KIMGUUNI/KIMGUUNI/assets/142488092/c81e53c1-2211-4882-9078-29ea1c0d51de" ></p>
 
 
